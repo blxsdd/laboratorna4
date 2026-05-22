@@ -1,0 +1,7 @@
+let str = "василь"
+
+function ucFirst(str) {
+    return str[0].toUpperCase() + str.slice(1);
+}
+
+console.log(ucFirst(str));
